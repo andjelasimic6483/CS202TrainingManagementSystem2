@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.cs202trainingmanagementsystem2.controller.FitnessTipsController"
+      spacing="10" prefWidth="600" prefHeight="500">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="🌐 Fitness Tips from the Web"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label text="Tips are fetched live from the internet using Jsoup"
+           style="-fx-font-size: 12px; -fx-text-fill: gray;"/>
+
+    <ListView fx:id="tipsList" prefHeight="350"
+              style="-fx-font-size: 14px;"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button fx:id="btnRefresh" text="🔄 Refresh Tips"
+                onAction="#loadTips"
+                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 13px;"
+                prefWidth="150"/>
+        <Label fx:id="messageLabel"
+               style="-fx-text-fill: green; -fx-font-size: 12px;"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,6 @@
+module:com.example.cs202trainingmanagementsystem2
+com.example.cs202trainingmanagementsystem2
+com.example.cs202trainingmanagementsystem2.controller
+com.example.cs202trainingmanagementsystem2.dao
+com.example.cs202trainingmanagementsystem2.model
+com.example.cs202trainingmanagementsystem2.util

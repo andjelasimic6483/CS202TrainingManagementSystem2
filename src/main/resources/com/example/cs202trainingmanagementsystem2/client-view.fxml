@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.cs202trainingmanagementsystem2.controller.ClientController"
+      spacing="10" prefWidth="750" prefHeight="550">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="Client Management" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="clientTable" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="colClientId" text="ID" prefWidth="40"/>
+            <TableColumn fx:id="colFirstName" text="First Name" prefWidth="100"/>
+            <TableColumn fx:id="colLastName" text="Last Name" prefWidth="100"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="150"/>
+            <TableColumn fx:id="colPhone" text="Phone" prefWidth="110"/>
+            <TableColumn fx:id="colGoal" text="Goal" prefWidth="180"/>
+        </columns>
+    </TableView>
+
+    <Label text="Add New Client" style="-fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="8">
+        <Label text="First Name:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="tfFirstName" prefWidth="180"
+                   GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="Last Name:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <TextField fx:id="tfLastName" prefWidth="180"
+                   GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+        <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="tfEmail" prefWidth="180"
+                   GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Phone:" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <TextField fx:id="tfPhone" prefWidth="180"
+                   GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+        <Label text="Goal:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <TextField fx:id="tfGoal" prefWidth="380"
+                   GridPane.columnIndex="1" GridPane.rowIndex="2"
+                   GridPane.columnSpan="3"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="Add Client" onAction="#handleAdd"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white;" prefWidth="120"/>
+        <Button text="Delete Selected" onAction="#handleDelete"
+                style="-fx-background-color: #f44336; -fx-text-fill: white;" prefWidth="130"/>
+        <Button text="Refresh" onAction="#handleRefresh"
+                style="-fx-background-color: #2196F3; -fx-text-fill: white;" prefWidth="100"/>
+    </HBox>
+
+    <Label fx:id="messageLabel" style="-fx-text-fill: green;"/>
+</VBox>
